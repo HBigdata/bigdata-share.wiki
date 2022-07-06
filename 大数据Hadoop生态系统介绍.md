@@ -6,30 +6,34 @@
 官方地址：[https://hadoop.apache.org](https://hadoop.apache.org)
 > Apache版本最原始（最基础）的版本，对于入门学习最好。
 
-![](https://img2022.cnblogs.com/blog/1601821/202204/1601821-20220416155020810-1612496804.png)
+![image](https://user-images.githubusercontent.com/29423118/177579031-31384ce0-1181-43ed-bdab-d74c4612c24e.png)
 
 #### 2、DKhadoop发行版
 Github地址：[https://github.com/dkhadoop/dk-fitting](https://github.com/dkhadoop/dk-fitting)
 > 有效的集成了整个HADOOP生态系统的全部组件，并深度优化，重新编译为一个完整的更高性能的大数据通用计算平台，实现了各部件的有机协调。因此DKH相比开源的大数据平台，在计算性能上有了高达5倍（最大）的性能提升。DKhadoop将复杂的大数据集群配置简化至三种节点（主节点、管理节点、计算节点），极大的简化了集群的管理运维，增强了集群的高可用性、高可维护性、高稳定性。
 
-![](https://img2022.cnblogs.com/blog/1601821/202204/1601821-20220416155039208-1814738359.png)
+![2](https://user-images.githubusercontent.com/29423118/177579328-380a01f7-ee83-4dd1-b143-3c2d9bcbbebf.png)
 
 #### 3、Cloudera发行版
 官方地址：[https://www.cloudera.com/products/open-source/apache-hadoop.html](https://www.cloudera.com/products/open-source/apache-hadoop.html)
 > CDH是Cloudera的hadoop发行版，完全开源，比Apache hadoop在兼容性，安全性，稳定性上有增强。
 
-![](https://img2022.cnblogs.com/blog/1601821/202204/1601821-20220416155306391-576352007.png)
+![3](https://user-images.githubusercontent.com/29423118/177579411-614a64ec-34d5-4540-9f46-9b557e57c122.png)
 
 #### 4、Hortonworks发行版
 官方地址：[https://www.cloudera.com/products/hdp.html](https://www.cloudera.com/products/hdp.html)
 > Hortonworks 的主打产品是Hortonworks Data Platform (HDP)，也同样是100%开源的产品，其版本特点：HDP包括稳定版本的Apache Hadoop的所有关键组件;安装方便，HDP包括一个现代化的，直观的用户界面的安装和配置工具。
-![](https://img2022.cnblogs.com/blog/1601821/202204/1601821-20220416155347326-1816229562.png)
+
+![4](https://user-images.githubusercontent.com/29423118/177579483-8a703ef1-50f9-4dfd-acbf-db498882a296.png)
+
 #### 5、华为hadoop发行版
 > **华为FusionInsight大数据平台是集Hadoop生态发行版**、大规模并行处理数据库、大数据云服务于一体的融合数据处理与服务平台，拥有端到端全生命周期的解决方案能力。除了提供包括批处理、内存计算、流计算和MPPDB在内的全方位数据处理能力外，还提供数据分析挖掘平台、数据服务平台，帮助用户实现从数据到知识，从知识到智慧的转换，进而帮助用户从海量数据中挖掘数据价值。
-![](https://img2022.cnblogs.com/blog/1601821/202204/1601821-20220416155407909-975850274.png)
+
+![5](https://user-images.githubusercontent.com/29423118/177579526-16059b3f-ec3f-4050-b4a6-7fcd5dd1051d.png)
 
 ### 2）Hadoop1.x -》 Hadoop2.x的演变
-![](https://img2022.cnblogs.com/blog/1601821/202204/1601821-20220416155429159-18263289.png)
+![6](https://user-images.githubusercontent.com/29423118/177579607-707db368-bcc4-4290-9fcf-f5287a75244e.png)
+
 ### 3）Hadoop2.x与Hadoop3.x区别对比
 **License**
 - Hadoop 2.x - Apache 2.0，开源
@@ -136,9 +140,10 @@ Hadoop 3.x - 如果有6个块，那么将有9个块占用6块空间，3个用于
 - 在2009年5月，Hadoop更是把1TB数据排序时间缩短到62秒。Hadoop从此名声大震，迅速发展成为大数据时代最具影响力的开源分布式开发平台，并成为事实上的大数据处理标准。
 
 ## 三、Hadoop生态系统
-![](https://img2022.cnblogs.com/blog/1601821/202204/1601821-20220416155546611-966519806.png)
+![7](https://user-images.githubusercontent.com/29423118/177579654-b74068bb-f648-4082-9db4-77f73bb2e673.png)
 
-![](https://img2022.cnblogs.com/blog/1601821/202204/1601821-20220416155557532-1124246257.png)
+![8](https://user-images.githubusercontent.com/29423118/177579702-5f74a6da-052b-481d-b0df-ac2e96be5f4a.png)
+
 - **HDFS**——Hadoop分布式文件系统，GFS的Java开源实现，运行于大型商用机器集群，可实现**分布式存储**。
 - **MapReduce**——一种并行**计算框架**，Google MapReduce模型的Java开源实现，基于其写出来的应用程序能够运行在由上千个商用机器组成的大型集群上，并以一种可靠容错的方式并行处理T级别及以上的数据集。（第一代的计算框架，自身存在一些弊端，所以导致企业里已经很少使用了）。
 - **Yarn**——Apache Hadoop YARN （Yet Another Resource Negotiator，另一种资源协调者）是一种新的 Hadoop **资源管理器**，它是一个通用资源管理系统，可为上层应用提供统一的资源管理和调度，它的引入为集群在利用率、资源统一管理和数据共享等方面带来了巨大好处。
